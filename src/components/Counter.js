@@ -15,7 +15,7 @@ const Counter = () => {
 
   return (
     <div>
-      <h2>Simple Counter</h2>
+      <h2>Simple Counter DAVOWE9952</h2>
       <p>Current Count: {count}</p>
       <button onClick={handleIncrement}>Increment</button>
       <button onClick={handleDecrement}>Decrement</button>
